@@ -1,0 +1,25 @@
+body{
+    margin: 0px;
+}
+.ul_container {
+    list-style-type: none;
+    background-color: black;
+    border-radius: 10px;
+    margin: 0px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+.ul_container  a {
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+}
+.ul_container a:hover{
+    background-color: darkgrey;
+}
+.div_utama {
+    display: flex;
+    gap: 20px;
+    background-color: red;
+}
